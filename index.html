@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MCQ Marks Calculator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="region" aria-label="MCQ Marks Calculator">
+      <div class="title"><div class="pill">MCQ MARKS CALCULATOR</div></div>
+
+      <form id="form" autocomplete="off" onsubmit="return false;">
+        <div class="row">
+          <div class="chip">TOTAL ANSWER:</div>
+          <input id="total" type="number" inputmode="numeric" min="0" max="200" placeholder="Enter how many you answers?" />
+        </div>
+        <div class="row">
+          <div class="chip">WRONG ANSWER:</div>
+          <input id="wrong" type="number" inputmode="numeric" min="0" max="200" placeholder="Enter wrong answers" />
+        </div>
+
+        <div class="actions">
+          <button id="check" class="btn" type="button" aria-label="Check Now">CHECK NOW!</button>
+        </div>
+        <div id="msg" class="error" aria-live="polite"></div>
+        <div id="out" class="result"></div>
+      </form>
+    </div>
+  </div>
+  <div class="frame" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
